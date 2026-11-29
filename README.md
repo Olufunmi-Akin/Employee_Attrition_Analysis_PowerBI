@@ -33,19 +33,24 @@ The dataset was sourced from an **HR Database** (provided in Microsoft Excel for
 * **Demographic & Departmental Breakdown:** Analyzed attrition counts across **Department**, **Education Level**, **Gender**, and **Age Group**.
 * **Role & Education Matrix:** Cross-tabulated attrition counts by **Job Role** and **Education Field** using a Power BI matrix to pinpoint high-turnover positions.
 
-### Attrition Count Analysis
+### Attrition Count Analysis & Dashboard Insights
 
+#### 1. Attrition by Department
 ![image](https://github.com/user-attachments/assets/3ca1aee9-d222-4852-8cf8-39ce893cd1fb)
 
-- *Insight*: The R$D department has the highest attrition count while the HR department has the lowest attrition count.
+*Insight:* The *Research & Development (R&D)* department recorded the highest attrition count, whereas the *Human Resources (HR)* department recorded the lowest.
 
+#### 2. Attrition by Education Field
 ![image](https://github.com/user-attachments/assets/2fdff0e1-827a-45e4-b19a-afe5c34ee26c)
 
-  - *Insight*: The Life Science Field has the highest attrition count, followed suit by Medical field while the Human Resources field has the lowest attrition count,
+ *Insight:* Employees from the *Life Sciences* field experienced the highest attrition, followed closely by the *Medical* field, while *Human Resources* had the lowest attrition count.
 
+ #### 3. Attrition by Gender
 ![image](https://github.com/user-attachments/assets/f0cfc1cb-4121-445f-83c3-600f252c330c)
 
-- *Insight*: The female gender has the higher attrition count.
+*Insight:* *Female* employees accounted for a higher attrition count compared to male employees.
 
-
-
+### Key Findings & Actionable Recommendations
+* *Target High-Turnover Technical & Specialized Teams:* Because *R&D* and specialized backgrounds (*Life Sciences* and *Medical*) drive the majority of employee exits, HR should conduct targeted stay interviews, review workload distribution, and benchmark compensation in these functions.
+* *Strengthen Gender-Focused Retention & Career Support:* With higher attrition observed among *female employees*, leadership should evaluate workplace flexibility, mentorship opportunities, and career progression pathways to improve long-term retention.
+* *Proactive Satisfaction Monitoring:* Implement quarterly pulse surveys across high-risk departments to detect declining job satisfaction early before it results in turnover.
