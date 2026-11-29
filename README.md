@@ -1,6 +1,4 @@
-# Lita_Class_Documentation
-
-### Project Title : Employee Retention and Attrition Analysis
+# Employee Retention and Attrition Analysis
 
 ### Project Overview 
 Employee turnover and attrition are critical issues for organizations, leading to increased costs, loss of 
