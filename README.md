@@ -2,11 +2,11 @@
 
 **Tools Used:** Microsoft Power BI • Microsoft Excel • GitHub 
 
-#### Project Overview
+### Project Overview
 
 Employee turnover and attrition are critical operational challenges that lead to increased hiring costs, loss of institutional knowledge, and productivity disruptions. In this project, I analyzed HR employee records to identify the primary drivers of employee attrition, evaluate workforce satisfaction across departments, and deliver actionable, data-driven retention strategies. 
 
-#### Data Source & Key Columns
+### Data Source & Key Columns
 
 The dataset was sourced from an **HR Database** (provided in Microsoft Excel format) containing demographic, compensation, and job satisfaction attributes: 
 
@@ -15,19 +15,19 @@ The dataset was sourced from an **HR Database** (provided in Microsoft Excel for
 * **Demographics:** Age group, gender, and education level
 * **Job Satisfaction Ratings:** Employee satisfaction scores across key workplace factors
 
-#### Tools Used
+### Tools Used
 
 * **Microsoft Power BI:** Data modeling, DAX measures, and interactive dashboard visualization
 * **Microsoft Excel:** Initial dataset inspection and storage
 * **GitHub:** Portfolio documentation and version control
 
-#### Methodology
+### Methodology
 
 1. **Data Cleaning & Preparation (Power Query):** Handled missing values, standardized data types, and created calculated columns and custom segments (such as income brackets and job satisfaction categories) to support deeper workforce segmentation.
 2. **Data Modeling & DAX Calculations:** Built core KPI measures to track overall headcount, total attrition count, and overall attrition rate.
 3. **Interactive Exploration & Visualization:** Designed a dynamic Power BI report featuring slicers for department, gender, and job role, alongside matrix breakdowns for multi-dimensional analysis.
 
-#### Key Analysis Areas
+### Key Analysis Areas
 
 * **Overall Attrition Metrics:** Calculated total employee headcount, total attrition count, and overall attrition rate.
 * **Demographic & Departmental Breakdown:** Analyzed attrition counts across **Department**, **Education Level**, **Gender**, and **Age Group**.
