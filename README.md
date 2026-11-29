@@ -1,4 +1,4 @@
-#### Employee Retention and Attrition Analysis
+# Employee Retention and Attrition Analysis
 
 **Tools Used:** Microsoft Power BI • Microsoft Excel • GitHub 
 
@@ -10,7 +10,7 @@ Employee turnover and attrition are critical operational challenges that lead to
 
 The dataset was sourced from an **HR Database** (provided in Microsoft Excel format) containing demographic, compensation, and job satisfaction attributes: 
 
-* **Attrition:** Indicates whether an employee left the organization (Yes / No)
+* *Attrition:* Indicates whether an employee left the organization (Yes / No)
 * **Department & Job Role:** Employee's functional work area, education field, and specific position
 * **Demographics:** Age group, gender, and education level
 * **Job Satisfaction Ratings:** Employee satisfaction scores across key workplace factors
