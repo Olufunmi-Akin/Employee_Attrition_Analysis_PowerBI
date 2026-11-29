@@ -1,45 +1,37 @@
-# Employee Retention and Attrition Analysis
+#### Employee Retention and Attrition Analysis
 
-### Project Overview 
-Employee turnover and attrition are critical issues for organizations, leading to increased costs, loss of 
-knowledge, and operational disruptions. The HR team seeks to understand the factors driving employee 
-turnover and attrition, assess the effectiveness of current retention strategies, and gauge overall 
-employee satisfaction. The goal is to provide actionable insights through data analysis to improve 
-retention strategies.
+**Tools Used:** Microsoft Power BI • Microsoft Excel • GitHub 
 
-### Data Sources
-The dataset was derived from HR Datababe
+#### Project Overview
 
-### Tools Used
-- Power BI
+Employee turnover and attrition are critical operational challenges that lead to increased hiring costs, loss of institutional knowledge, and productivity disruptions. In this project, I analyzed HR employee records to identify the primary drivers of employee attrition, evaluate workforce satisfaction across departments, and deliver actionable, data-driven retention strategies. 
 
-### Dataset
-The datasets are provided as Excel files and includes various employee-related attributes. Load this 
-dataset into Power BI to perform all analyses and develop your interactive reports and dashboards
+#### Data Source & Key Columns
 
-### Key Columns
-- Attrition : Indicates if an employee left the company
-- Department and Role job : Employee's work area and position.
-- Gender: Either Male or Female.
-- Job Satisfaction Ratings:How satisfied employee are with the job.
+The dataset was sourced from an **HR Database** (provided in Microsoft Excel format) containing demographic, compensation, and job satisfaction attributes: 
 
-### Data Cleaning and Preparation
-- Overview of data cleaning and preprocessing steps performed.
-- Handling missing values, data type conversions, and creating calculated columns.
-- Example of a data transformation step could be segmentation of staff into various
-income bracket, job satisfaction categories etc.
+* **Attrition:** Indicates whether an employee left the organization (Yes / No)
+* **Department & Job Role:** Employee's functional work area, education field, and specific position
+* **Demographics:** Age group, gender, and education level
+* **Job Satisfaction Ratings:** Employee satisfaction scores across key workplace factors
 
-### Data Exploration in Power BI:
-- Initial Data Analysis: Use Power BI to perform data analysis visualizations to understand data 
-distributions and relationships between variables.
-- Use filters and slicers to explore specific subsets of the data (e.g., by department, gender, job 
-role).
+#### Tools Used
 
-### Key Analysis Area:
-- Calculate overall attrition rate.
-- Calculate Total number of attrition.
-- Calculate the attrition count by Department, Education, Gender and Age.
-- Calculate the attrition count by Job role and Eduction Field using a matrix
+* **Microsoft Power BI:** Data modeling, DAX measures, and interactive dashboard visualization
+* **Microsoft Excel:** Initial dataset inspection and storage
+* **GitHub:** Portfolio documentation and version control
+
+#### Methodology
+
+1. **Data Cleaning & Preparation (Power Query):** Handled missing values, standardized data types, and created calculated columns and custom segments (such as income brackets and job satisfaction categories) to support deeper workforce segmentation.
+2. **Data Modeling & DAX Calculations:** Built core KPI measures to track overall headcount, total attrition count, and overall attrition rate.
+3. **Interactive Exploration & Visualization:** Designed a dynamic Power BI report featuring slicers for department, gender, and job role, alongside matrix breakdowns for multi-dimensional analysis.
+
+#### Key Analysis Areas
+
+* **Overall Attrition Metrics:** Calculated total employee headcount, total attrition count, and overall attrition rate.
+* **Demographic & Departmental Breakdown:** Analyzed attrition counts across **Department**, **Education Level**, **Gender**, and **Age Group**.
+* **Role & Education Matrix:** Cross-tabulated attrition counts by **Job Role** and **Education Field** using a Power BI matrix to pinpoint high-turnover positions.
 
 ### Attrition Count Analysis
 
